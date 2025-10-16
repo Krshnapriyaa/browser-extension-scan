@@ -1,4 +1,4 @@
-# Task 7 — Identify & Remove Suspicious Browser Extensions
+#  Identify & Remove Suspicious Browser Extensions
 
 ## Objective
 Inspect browser extensions, identify unnecessary or risky ones, and remove them to reduce attack surface.
